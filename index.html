@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Playground</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <div class="header-inner">
+      <a class="logo" href="#home">CSS<span>Playground</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#flexbox">Flexbox</a>
+        <a href="#pseudo-classes">Pseudo Classes</a>
+        <a href="#hover-effects">Hover Effects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Master Flexbox &amp; CSS</h1>
+        <p>Learn CSS Flexbox, Pseudo Classes and<br class="desktop-break">
+          Pseudo Elements with practical examples<br class="desktop-break">
+          and interactive hover effects.</p>
+        <a class="hero-button" href="#flexbox">Explore Examples</a>
+      </div>
+    </section>
+
+    <section class="content-section flexbox-section" id="flexbox">
+      <div class="section-heading">
+        <h2><span class="sparkle">✦</span> CSS Flexbox</h2>
+        <p>Hover over the cards and explore their<br class="desktop-break"> behavior.</p>
+      </div>
+
+      <div class="flex-card-list">
+        <article class="flex-card">
+          <div class="card-icon">📦</div>
+          <h3>Flex Container</h3>
+          <p>Learn how display flex arranges child elements in a row.</p>
+        </article>
+        <article class="flex-card">
+          <div class="card-icon">🎯</div>
+          <h3>Alignment</h3>
+          <p>Control elements using justify-content and align-items.</p>
+        </article>
+        <article class="flex-card">
+          <div class="card-icon">📐</div>
+          <h3>Flex Wrap</h3>
+          <p>Understand how items move to the next row automatically.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section pseudo-section" id="pseudo-classes">
+      <div class="section-heading">
+        <h2><span class="sparkle">✦</span> Pseudo Classes</h2>
+        <p>Different CSS selectors targeting element<br class="desktop-break"> states and positions.</p>
+      </div>
+
+      <div class="pseudo-demo">
+        <div class="pseudo-item">First Child</div>
+        <div class="pseudo-item">Second Child</div>
+        <div class="pseudo-item">Nth Child</div>
+        <div class="pseudo-item">Last Child</div>
+      </div>
+    </section>
+
+    <section class="content-section hover-section" id="hover-effects">
+      <div class="section-heading">
+        <h2><span class="sparkle">✦</span> Creative Hover<br class="mobile-break"> Effects</h2>
+        <p>Move your mouse over each element.</p>
+      </div>
+
+      <div class="hover-card-list">
+        <div class="hover-card hover-one"><span>Hover Me 01</span></div>
+        <div class="hover-card hover-two"><span>Hover Me 02</span></div>
+        <div class="hover-card hover-three"><span>Hover Me 03</span></div>
+      </div>
+    </section>
+
+    <section class="content-section tooltip-section" id="tooltip">
+      <div class="section-heading">
+        <h2><span class="sparkle">✦</span> Pseudo Element<br class="mobile-break"> Tooltip</h2>
+        <p>Created completely using CSS ::after.</p>
+      </div>
+      <button class="tooltip-button" type="button" data-tooltip="This tooltip is made with CSS!">Hover Here</button>
+    </section>
+
+    <section class="content-section focus-section" id="focus">
+      <div class="section-heading">
+        <h2><span class="sparkle">✦</span> Focus Pseudo Class</h2>
+        <p>Click inside the input fields to see the effect.</p>
+      </div>
+      <form class="focus-form">
+        <label class="visually-hidden" for="name">Your name</label>
+        <input id="name" type="text" placeholder="Enter your name">
+        <label class="visually-hidden" for="email">Your email</label>
+        <input id="email" type="email" placeholder="Enter your email">
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><span>♥</span> Created with HTML &amp; CSS — CSS Playground</p>
+  </footer>
+</body>
+</html>
